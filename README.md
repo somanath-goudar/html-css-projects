@@ -1,12 +1,19 @@
-# CLONES With HTML and CSS
+# hulu-clone-enhanced
+A modern, responsive Hulu-inspired streaming platform clone built for learning and showcasing front-end and full-stack development skills. This project enhances the original Hulu clone with new features, improved UI, and better performance.
 
-Best Viewd in Desktop
+## Features
+- Responsive Design – Works seamlessly on desktop, tablet, and mobile devices.
+- Enhanced UI/UX – Improved layout, animations, and hover effects for a modern streaming experience.
+- Movie & Series Listings – Displays trending, popular, and recommended content.
 
-#### Hulu Clone - <a href="https://somanath-goudar.github.io/html-css-projects/hulu-clone/">Demo</a> | <a href="https://youtu.be/azNYuhSFHfU">Watch Tutorial</a>
-#### Twitter Clone - <a href="https://somanath-goudar.github.io/html-css-projects/twitter-clone/">Demo</a> | <a href="https://youtu.be/TSsPAOmTFsM">Watch Tutorial</a>
-#### Netflix Clone - <a href="https://somanath-goudar.github.io/html-css-projects/netflix-clone/">Demo</a> | <a href="https://youtu.be/9nywQdjKnJI">Watch Tutorial</a>
-#### Facebook Clone - <a href="https://somanath-goudar.github.io/html-css-projects/facebook-clone/">Demo</a> | <a href="https://youtu.be/-pUVDYFVFpw">Watch Tutorial</a>
-#### GMAIL Clone - <a href="https://somanath-goudar.github.io/html-css-projects/gmail-clone/">Demo</a> | <a href="https://youtu.be/ZgUehcvVx7g">Watch Tutorial</a>
-#### Google Clone - <a href="https://somanath-goudar.github.io/html-css-projects/google-clone/">Demo</a> | <a href="https://youtu.be/zhH9uvTOyQM">Watch Tutorial</a>
-#### LinkedIn Clone - <a href="https://somanath-goudar.github.io/html-css-projects/linkedin-clone/">Demo</a> | <a href="https://youtu.be/RnN6r0fTbvQ">Watch Tutorial</a>
-#### Youtube Clone - <a href="https://somanath-goudar.github.io/html-css-projects/youtube-clone/">Demo</a> | <a href="https://youtu.be/pOAwQ0FkVz8">Watch Tutorial</a>
+## Tech Stack
+- HTML
+- CSS
+- JAVASCRIPT
+
+## Screnshot
+![ScreenShot](https://github.com/mohammadzali2005/hulu-clone-enhanced/blob/master/Screenshot%20.png)
+
+## Links
+- [Live Demo](https://mohammadzali2005.github.io/hulu-clone-enhanced/)
+- [Repo](https://github.com/mohammadzali2005/hulu-clone-enhanced)
